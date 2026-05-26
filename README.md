@@ -1,5 +1,7 @@
 # Task Summary Sidebar — Opencode TUI Plugin
 
+[中文文档](./README.zh.md)
+
 Displays active agent tasks in the TUI sidebar with status, objective, and background summary.
 
 ![sidebar screenshot placeholder]
